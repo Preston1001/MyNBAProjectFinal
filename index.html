@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Early 2000s NBA — Home</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <nav>
+    <a href="index.html">Home</a> |
+    <a href="players.html">Players</a> |
+    <a href="moments.html">Moments</a> |
+    <a href="drafts.html">Drafts</a> |
+    <a href="championships.html">Championships</a> |
+    <a href="quiz.html">Quiz</a> |
+    <a href="more.html">More Info</a>
+  </nav>
+
+  <main class="container">
+    <h1>Welcome to Early 2000s NBA</h1>
+    <p>Explore players, moments, drafts, championships, and more.</p>
+    <img src="AllenIversonCrossover.jpg" alt="Allen Iverson crossover">
+
+    <section class="customize">
+      <h2>Customize the Look</h2>
+      <form id="style-form" class="controls">
+        <div class="control">
+          <label for="theme-select">Theme</label>
+          <select id="theme-select">
+            <option value="classic">Classic (Times New Roman, pastel)</option>
+            <option value="dark">Dark (charcoal & mint)</option>
+            <option value="sky">Sky (light blue & navy)</option>
+          </select>
+        </div>
+  <div class="control">
+          <span>Accent color</span>
+          <label><input type="radio" name="accent" value="#4b7bec" checked> Blue</label>
+          <label><input type="radio" name="accent" value="#e67e22"> Orange</label>
+          <label><input type="radio" name="accent" value="#2ecc71"> Green</label>
+        </div>
+        <button type="button" id="apply-style">Apply</button>
+        <button type="button" id="reset-style">Reset</button>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

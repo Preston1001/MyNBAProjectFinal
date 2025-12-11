@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>NBA Quiz</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <nav>
+    <a href="index.html">Home</a> |
+    <a href="players.html">Players</a> |
+    <a href="moments.html">Moments</a> |
+    <a href="drafts.html">Drafts</a> |
+    <a href="championships.html">Championships</a> |
+    <a href="quiz.html">Quiz</a> |
+    <a href="more.html">More Info</a>
+  </nav>
+  <main class="container">
+    <h1>NBA Quiz</h1>
+    <form id="quiz-form" class="quiz-form">
+      <fieldset>
+        <legend>Test your early 2000s NBA knowledge</legend>
+
+    <div class="quiz-item">
+       <label for="q1">Who was the 2001 NBA MVP?</label>
+       <select id="q1" name="q1" required>
+       <option value="">Select...</option>
+      <option value="Allen Iverson">Allen Iverson</option>
+       <option value="Shaquille O'Neal">Shaquille O’Neal</option>
+       <option value="Tim Duncan">Tim Duncan</option>
+      </select>
+        </div>
+        <div class="quiz-item">
+          <p>Which team won the 2004 NBA Finals?</p>
+          <label><input type="radio" name="q2" value="Pistons" required> Detroit Pistons</label>
+          <label><input type="radio" name="q2" value="Lakers"> Los Angeles Lakers</label>
+          <label><input type="radio" name="q2" value="Spurs"> San Antonio Spurs</label>
+        </div>
+        <div class="quiz-item">
+          <label for="q3">Name a player from the 2003 draft class:</label>
+          <input type="text" id="q3" name="q3" placeholder="e.g., LeBron James" required>
+        </div>
+        <div class="quiz-item">
+          <label for="q4">How many championships did the Spurs win from 2000–2009?</label>
+          <input type="number" id="q4" name="q4" min="0" max="10" required>
+        </div>
+        <button type="submit">Submit</button>
+        <button type="button" id="quiz-reset">Reset</button>
+      </fieldset>
+    </form>
+    <section id="quiz-result" class="quiz-result" aria-live="polite"></section>
+  </main>
+</body>
+</html>
